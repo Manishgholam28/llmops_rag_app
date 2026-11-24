@@ -5,7 +5,7 @@ ROOT_DIR = Path(__file__).resolve().parent
  
 
 #set the tracking server
-mlflow.set_tracking_uri("http://127.0.0.1:5000/")
+mlflow.set_tracking_uri("https://dagshub.com/Manishgholam28/llmops_rag_app.mlflow")
 
 #set the experiment name
 mlflow.set_experiment("campusx_rag_app")
